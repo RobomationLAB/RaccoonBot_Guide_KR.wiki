@@ -12,7 +12,7 @@
 
 우측 사이드바의 **목차**에서 원하는 **도움말 항목**을 선택하여 라쿤봇의 **기능, 설정, 동작 원리** 등을 단계별로 확인할 수 있습니다.
 
-또한 **RobomationLAB**을 활용한 코딩 사용자를 위한 [**Coding Guide WiKi**](https://github.com/RobomationLAB/Coding_Guide_KR/wiki) 도 함께 참고하시기 바랍니다.
+또한 **RobomationLAB**을 활용한 코딩 사용자를 위한 [**사용 가이드 WiKi**](https://github.com/RobomationLAB/User_Guide/wiki) 도 함께 참고하시기 바랍니다.
 
 즉시 코딩을 시작하고 싶다면 아래 링크를 클릭하세요.  
 🧩 [**RobomationLAB 바로가기**](https://robomationlab.com/)  
