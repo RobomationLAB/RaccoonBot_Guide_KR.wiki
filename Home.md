@@ -15,9 +15,7 @@
 또한 **RobomationLAB**을 활용한 코딩 사용자를 위한 [**사용 가이드**](https://docs.robomationlab.com) 도 함께 참고하시기 바랍니다.
 
 즉시 코딩을 시작하고 싶다면 아래 링크를 클릭하세요.  
-🧩 [**RobomationLAB 바로가기**](https://robomationlab.com/)  
-
-
+🧩 [**RobomationLAB 바로가기**](https://blockcomposer.robomationlab.com/)  
 
 
 <br><br>
